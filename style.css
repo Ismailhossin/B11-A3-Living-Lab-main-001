@@ -1,0 +1,29 @@
+@media screen and (min-width: 768px) {
+  .bg-img {
+    background-image: url(c1-assets/cat-big-1.png);
+    background-position: end;
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 75vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .responsive-menu {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+  }
+  .navbar-end {
+    display: none;
+  }
+  .logo {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .smail-screen {
+    margin: 0 1rem;
+  }
+}

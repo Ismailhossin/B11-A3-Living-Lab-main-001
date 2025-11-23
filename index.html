@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- daisy ui link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // clifford: "#da373d",
+              primary: "#FFF9F4",
+              color: "#FFDC26",
+              "color-1": "#F9DF8A",
+            },
+          },
+        },
+      };
+    </script>
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- WOW.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+    <title>B11-A3-Living-Lab-main</title>
+  </head>
+  <body>
+    <!-- header section -->
+    <header class="">
+      <!-- navber -->
+      <div class="bg-primary">
+        <div class="md:navbar sm:container sm:mx-auto smail-screen">
+          <div class="md:navbar-start responsive-menu">
+            <div class="dropdown">
+              <div tabindex="0" role="button" class="btn btn-ghost md:hidden">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 6h16M4 12h8m-8 6h16"
+                  />
+                </svg>
+              </div>
+              <ul
+                tabindex="-1"
+                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow-2xl"
+              >
+                <li><a>Find a pet</a></li>
+                <li><a>Breeds</a></li>
+                <li><a>Contact us</a></li>
+                <div class="space-y-3 md:hidden">
+                  <i class="fa-solid fa-bell"></i><br />
+                  <i class="fa-solid fa-magnifying-glass"></i><br />
+                  <a class="btn border bg-transparent border-color">Register</a
+                  ><br />
+                  <a class="btn bg-color">Register</a>
+                </div>
+              </ul>
+            </div>
+            <div class="flex">
+              <img src="c1-assets/logo-header.png" alt="logo" />
+              <a class="btn btn-ghost text-xl logo bg-transparent shadow-none"
+                >Browse<span class="text-color">4</span>Pets</a
+              >
+            </div>
+          </div>
+          <div class="navbar-center hidden md:flex">
+            <ul class="menu menu-horizontal px-1">
+              <li><a class="bg-transparent">Find a pet</a></li>
+              <li><a class="bg-transparent">Breeds</a></li>
+              <li><a class="bg-transparent">Contact us</a></li>
+            </ul>
+          </div>
+          <div class="navbar-end gap-5">
+            <i class="fa-solid fa-bell"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a class="btn border bg-transparent border-color">Login</a>
+            <a class="btn bg-color">Register</a>
+          </div>
+        </div>
+      </div>
+      <!-- banner -->
+      <div class="hero sm:container sm:mx-auto smail-screen bg-img">
+        <div class="">
+          <div class="lg:w-1/2">
+            <h1 class="text-5xl font-bold">
+              Pamper Your Pet, Because They Deserve the Bes
+            </h1>
+            <p class="py-6">
+              Discover a world of treats, toys, and essentials handpicked for
+              your furry friends. Shop now and make tails wag with joy!
+            </p>
+            <a class="btn bg-color">Find a pet</a>
+          </div>
+          <div class="banner-img md:hidden -mt-20">
+            <img src="c1-assets/cat-big.png" class="rounded-lg" />
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Browse By Categories section -->
+    <main class="sm:container sm:mx-auto my-10 smail-screen">
+      <section>
+        <h2 class="font-bold text-2xl">Browse By Categories</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-7">
+          <!-- card - 1 -->
+          <div class="card bg-color-1">
+            <figure class="pt-5">
+              <img
+                src="c1-assets/dog-cartoon.png"
+                alt="Shoes"
+                class="bg-white w-24 h-24 rounded-full p-3"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title">Dog</h2>
+              <p>3 items</p>
+            </div>
+          </div>
+          <!-- card - 2 -->
+          <div class="card bg-color-1">
+            <figure class="pt-5">
+              <img
+                src="c1-assets/fish-cartoon.png"
+                alt="Shoes"
+                class="bg-white w-24 h-24 rounded-full p-3"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title">Fish</h2>
+              <p>3 items</p>
+            </div>
+          </div>
+          <!-- card - 3 -->
+          <div class="card bg-color-1">
+            <figure class="pt-5">
+              <img
+                src="c1-assets/cat-cartoon.png"
+                alt="Shoes"
+                class="bg-white w-24 h-24 rounded-full p-3"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title">Cat</h2>
+              <p>3 items</p>
+            </div>
+          </div>
+          <!-- card - 4 -->
+          <div class="card bg-color-1">
+            <figure class="pt-5">
+              <img
+                src="c1-assets/bird-cartoon.png"
+                alt="Shoes"
+                class="bg-white w-24 h-24 rounded-full p-3"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title">Birds</h2>
+              <p>3 items</p>
+            </div>
+          </div>
+          <!-- card - 5 -->
+          <div class="card bg-color-1">
+            <figure class="pt-5">
+              <img
+                src="c1-assets/mouse-cartoon.png"
+                alt="Shoes"
+                class="bg-white w-24 h-24 rounded-full p-3"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title">Small pet</h2>
+              <p>3 items</p>
+            </div>
+          </div>
+          <!-- card - 6 -->
+          <div class="card bg-color-1">
+            <figure class="pt-5">
+              <img
+                src="c1-assets/rabbit-cartoon.png"
+                alt="Shoes"
+                class="bg-white w-24 h-24 rounded-full p-3"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title">Rabit</h2>
+              <p>2 items</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <main class="bg-primary hidden">
+      <section class="container mx-auto py-10">
+        <h2 class="text-2xl font-bold">Trending Pet Products</h2>
+        <div class="grid lg:grid-cols-3 gap-5 mt-8">
+          <div class="card bg-color-1 col-span-1 p-5">
+            <div class="space-y-2">
+              <h2 class="card-title font-bold text-2xl">T-Shirt For Dogs</h2>
+              <p>
+                Discover a world of treats, toys, and essentials handpicked for
+                your furry friends. Shop now and make tails wag with joy!
+              </p>
+              <a class="btn bg-white">Shop Now</a>
+            </div>
+            <figure class="-mt-10 ml-10">
+              <img class="w-1/2" src="c1-assets/cute-pet-mid.png" alt="Shoes" />
+            </figure>
+          </div>
+          <div class="grid grid-cols-3 gap-3 col-span-2">
+            <!-- card-1 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-2 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-3 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-4 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-5 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-6 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-7 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-8 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+             <!-- card-9 -->
+            <div class="items-center bg-base-100 flex justify-start gap-5 rounded-lg p-2">
+              <div class="bg-primary rounded-md">
+                <img src="c1-assets/dog-cartoon.png" class="p-2" alt="">
+              </div>
+              <div class="">
+                <div class="flex justify-start gap-2 items-center">
+                  <i class="fa-solid fa-star text-orange-300"></i>
+                  <p>4.5</p>
+                </div>
+                <h2 class="">Pet Bed</h2>
+                <p>
+                  $39.99
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- footer section -->
+    <footer></footer>
+    <script>
+      new WOW().init();
+    </script>
+  </body>
+</html>
