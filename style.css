@@ -1,3 +1,12 @@
+
+.gradient-bg{
+  background: linear-gradient(to right, #F8CCFB, #ACD2FD);
+}
+.gradient-bg-1{
+  background: linear-gradient(to right, #FFF9F4, #F9DF8A);
+}
+
+
 @media screen and (min-width: 768px) {
   .bg-img {
     background-image: url(c1-assets/cat-big-1.png);
@@ -24,6 +33,22 @@
 
 @media (max-width: 640px) {
   .smail-screen {
-    margin: 0 1rem;
+    padding: 0 20px;
+  }
+  .sect-Pawsome{
+    margin:0 20px;
+  }
+  .T-Shirt{
+    text-align: center;
+  }
+  .Price-title, .price-discription{
+    display: none;
+  }
+  .price-card{
+    flex-direction: column;
+  }
+  .price{
+    color: white;
+    font-size: 1.8rem;
   }
 }
